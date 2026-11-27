@@ -1,0 +1,82 @@
+[
+  {
+    "$type": "printed",
+    "pageCount": 320,
+    "id": 1,
+    "title": "The Knight in the Panther's Skin",
+    "author": "Shota Rustaveli",
+    "year": 1200,
+    "price": 25.0,
+    "addedBy": ""
+  },
+  {
+    "$type": "printed",
+    "pageCount": 700,
+    "id": 2,
+    "title": "Data Tutashkhia",
+    "author": "Chabua Amirejibi",
+    "year": 1975,
+    "price": 30.0,
+    "addedBy": ""
+  },
+  {
+    "$type": "printed",
+    "pageCount": 328,
+    "id": 3,
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "price": 18.5,
+    "addedBy": ""
+  },
+  {
+    "$type": "ebook",
+    "fileSize": 4,
+    "id": 4,
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J. K. Rowling",
+    "year": 1997,
+    "price": 22.0,
+    "addedBy": ""
+  },
+  {
+    "$type": "printed",
+    "pageCount": 310,
+    "id": 5,
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "year": 1937,
+    "price": 27.0,
+    "addedBy": ""
+  },
+  {
+    "$type": "ebook",
+    "fileSize": 3,
+    "id": 6,
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupery",
+    "year": 1943,
+    "price": 9.9,
+    "addedBy": ""
+  },
+  {
+    "$type": "printed",
+    "pageCount": 208,
+    "id": 7,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "year": 1988,
+    "price": 19.0,
+    "addedBy": ""
+  },
+  {
+    "$type": "ebook",
+    "fileSize": 8,
+    "id": 8,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008,
+    "price": 45.0,
+    "addedBy": ""
+  }
+]
